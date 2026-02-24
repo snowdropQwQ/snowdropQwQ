@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**snowdropQwQ/snowdropQwQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* You can call me **snowdrop**(**雪落**)
 
-Here are some ideas to get you started:
+* **NOTE**: I have already migrated to **[Codeberg](https://codeberg.org/snowdropQwQ/)**!!!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* My blog: https://blog.snowqwq.dev/
+
+    * Detailed about me: https://blog.snowqwq.dev/Intro.html
+
+* 可愛くなりたい！
+
+* 🏳️‍⚧️, btw, I use Arch
+
+* OpenPGP
+
+    * Fingerprint: AF9B 77E9 1E14 DBDE 05CD D19A 4537 77AA B831 42BD
+
+    * Public Key: 453777AAB83142BD
+

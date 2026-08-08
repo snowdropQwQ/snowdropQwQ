@@ -12,7 +12,7 @@
 
 - 可愛くなりたい！
 
-- btw, I use Arch
+- 🏳️‍⚧️ btw, I use Arch
 
 - OpenPGP
 

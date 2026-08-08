@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Now Playing](https://scrobcrd.vercel.app/api?user=snowdropQwQ&source=listenbrainz&mode=now&bg=FFD9DF&accent=524345)](https://listenbrainz.org/user/snowdropqwq)
+
 - You can call me **snowdrop**(**雪落**)
 
 - **NOTE**: I have already migrated to **[Codeberg](https://codeberg.org/snowdropQwQ/)**!!!
